@@ -1,136 +1,4 @@
 data_date,ticker,name,deviation,index
-2026-12-08,AAOI,Applied Optoelectronics,-69.25,R1K
-2026-12-08,IREN,Iren,-66.79,R1K
-2026-12-08,FMC,FMC Corp,-66.48,SPX
-2026-12-08,FRMI,Fermi INC,-60.88,R1K
-2026-12-08,ASTS,Ast Spacemobile Class A,-60.17,R1K
-2026-12-08,OKLO,Oklo Class A,-59.18,R1K
-2026-12-08,XE,X-energy INC Class A,-57.89,R1K
-2026-12-08,PL,Planet Labs Class A,-57.01,R1K
-2026-12-08,GLXY,Galaxy Digital INC Class A,-56.16,R1K
-2026-12-08,APLD,Applied Digital CORP,-55.0,R1K
-2026-12-08,MPT,Medical Properties Trust REIT INC,-53.86,R1K
-2026-12-08,ALM,Almonty Industries,-52.38,R1K
-2026-12-08,QS,Quantumscape Class A,-52.09,R1K
-2026-12-08,UWMC,Uwm Holdings Class A,-52.08,R1K
-2026-12-08,IONS,Ionis Pharmaceuticals,-51.76,R1K
-2026-12-08,DY,Dycom Industries INC,-51.26,R1K
-2026-12-08,TTMI,Ttm Technologies INC,-51.12,R1K
-2026-12-08,MSTR,Strategy INC Class A,-50.0,R1K
-2026-12-08,CRDO,Credo Technology Group Holding LTD,-49.58,R1K
-2026-12-08,STRL,Sterling Infrastructure,-47.67,R1K
-2026-12-08,CRWV,Coreweave Class A,-47.49,R1K
-2026-12-08,ENPH,Enphase Energy,-46.34,SPX+R1K
-2026-12-08,WHR,Whirlpool,-45.55,SPX+R1K
-2026-12-08,CRCL,Circle Internet Group Class A,-45.45,R1K
-2026-12-08,KRMN,Karman Holdings INC,-45.21,R1K
-2026-12-08,KTOS,Kratos Defense And Security Soluti,-44.54,R1K
-2026-12-08,SNDK,Sandisk,-44.5,R1K
-2026-12-08,FPS,Forgent Power Solutions Class A,-43.59,R1K
-2026-12-08,AMKR,Amkor Technology,-42.84,R1K
-2026-12-08,ALB,Albemarle,-42.39,SPX+R1K
-2026-12-08,COIN,Coinbase Global INC Class A,-41.68,R1K
-2026-12-08,MTZ,Mastec INC,-41.64,R1K
-2026-12-08,BMNR,Bitmine Immersion Technologies,-41.47,R1K
-2026-12-08,VICR,Vicor,-40.66,R1K
-2026-12-08,WULF,Terawulf,-40.34,R1K
-2026-12-08,FN,Fabrinet,-38.13,R1K
-2026-12-08,FICO,Fair Isaac,-37.31,SPX+R1K
-2026-12-08,INTC,Intel,-37.24,SPX+NDX+R1K
-2026-12-08,FIS,Fidelity National Info,-36.81,SPX+R1K
-2026-12-08,IESC,Ies INC,-36.26,R1K
-2026-12-08,TER,Teradyne,-35.72,SPX+R1K
-2026-12-08,AVAV,Aerovironment INC,-35.45,R1K
-2026-12-08,NVDA,Nvidia,-35.27,SPX+NDX+R1K
-2026-12-08,RDDT,Reddit Class A,-35.19,R1K
-2026-12-08,ORCL,Oracle,-35.05,SPX+R1K
-2026-12-08,CIEN,Ciena,-34.81,R1K
-2026-12-08,AUR,Aurora Innovation Class A,-34.41,R1K
-2026-12-08,ECG,Everus Construction Group,-34.07,R1K
-2026-12-08,BHF,Brighthouse Financial,-34.02,R1K
-2026-12-08,CTVA,Corteva,-34.01,SPX+R1K
-2026-12-08,VRT,Vertiv Holdings Class A,-33.5,R1K
-2026-12-08,IPGP,Ipg Photonics CORP,-33.28,R1K
-2026-12-08,APTV,Aptiv PLC,-33.07,SPX+R1K
-2026-12-08,FLEX,Flex LTD,-33.01,R1K
-2026-12-08,AA,Alcoa CORP,-32.98,R1K
-2026-12-08,FORM,Formfactor INC,-32.77,R1K
-2026-12-08,LRCX,Lam Research,-32.64,SPX+NDX+R1K
-2026-12-08,CRS,Carpenter Technology,-32.63,R1K
-2026-12-08,BLSH,Bullish,-32.4,R1K
-2026-12-08,ALNY,Alnylam Pharmaceuticals,-32.01,R1K
-2026-12-08,ARWR,Arrowhead Pharmaceuticals,-31.57,R1K
-2026-12-08,LITE,Lumentum Holdings,-31.49,R1K
-2026-12-08,GFS,Globalfoundries,-31.4,R1K
-2026-12-08,ALAB,Astera Labs,-30.88,R1K
-2026-12-08,GLW,Corning,-30.87,SPX+R1K
-2026-12-08,DOCN,Digitalocean Holdings,-30.86,R1K
-2026-12-08,ONTO,Onto Innovation,-30.78,R1K
-2026-12-08,TPL,Texas Pacific Land,-30.71,R1K
-2026-12-08,SFM,Sprouts Farmers Market INC,-30.63,R1K
-2026-12-08,NXT,Nextpower INC Class A,-30.55,R1K
-2026-12-08,AEIS,Advanced Energy Industries,-30.17,R1K
-2026-12-08,BFAM,Bright Horizons Family Solutions I,-30.15,R1K
-2026-12-08,SMCI,Super Micro Computer INC,-30.08,R1K
-2026-12-08,MP,MP Materials CORP Class A,-29.84,R1K
-2026-12-08,FSLR,First Solar,-29.83,SPX+R1K
-2026-12-08,WDC,Western Digital,-29.47,SPX+R1K
-2026-12-08,JBLU,JetBlue Airways,-29.14,DJI
-2026-12-08,AMAT,Applied Materials,-28.88,SPX+NDX+R1K
-2026-12-08,CAT,Caterpillar,-28.78,SPX+DJI+R1K
-2026-12-08,FIX,Comfort Systems USA,-28.5,R1K
-2026-12-08,SPXC,Spx Technologies INC,-28.05,R1K
-2026-12-08,STWD,Starwood Property Trust REIT INC,-27.64,R1K
-2026-12-08,BROS,Dutch Bros Class A,-27.58,R1K
-2026-12-08,STX,Seagate,-27.5,SPX
-2026-12-08,SITM,Sitime,-27.4,R1K
-2026-12-08,QXO,Qxo INC,-27.39,R1K
-2026-12-08,MKSI,Mks,-27.3,R1K
-2026-12-08,SLM,Slm CORP,-27.29,R1K
-2026-12-08,CW,Curtiss Wright,-26.82,R1K
-2026-12-08,ALGM,Allegro Microsystems INC,-26.35,R1K
-2026-12-08,WLK,Westlake CORP,-26.3,R1K
-2026-12-08,BURL,Burlington Stores,-26.12,R1K
-2026-12-08,FLUT,Flutter Entertainment PLC,-25.97,R1K
-2026-12-08,LOPE,Grand Canyon Education INC,-25.74,R1K
-2026-12-08,RKLB,Rocket Lab CORP,-25.55,R1K
-2026-12-08,POWL,Powell Industries INC,-24.86,R1K
-2026-12-08,ON,ON Semiconductor,-24.81,SPX+NDX+R1K
-2026-12-08,CDE,Coeur Mining,-24.73,R1K
-2026-12-08,CMI,Cummins,-24.65,SPX+R1K
-2026-12-08,NFLX,Netflix,-24.63,SPX+NDX+R1K
-2026-12-08,RMBS,Rambus,-24.55,R1K
-2026-12-08,BWXT,Bwx Technologies INC,-24.29,R1K
-2026-12-08,NVT,Nvent Electric PLC,-24.23,R1K
-2026-12-08,OLN,Olin CORP,-24.04,R1K
-2026-12-08,HL,Hecla Mining,-23.83,R1K
-2026-12-08,MCHP,Microchip Technology,-23.69,SPX+NDX+R1K
-2026-12-08,MRVL,Marvell Technology,-23.62,NDX+R1K
-2026-12-08,IONQ,Ionq,-23.52,R1K
-2026-12-08,BLDR,Builders FirstSource,-23.38,SPX+R1K
-2026-12-08,HOOD,Robinhood Markets Class A,-23.36,R1K
-2026-12-08,NOW,ServiceNow,-23.35,SPX+R1K
-2026-12-08,CRUS,Cirrus Logic,-23.34,R1K
-2026-12-08,LKQ,Lkq CORP,-23.25,SPX+R1K
-2026-12-08,JBL,Jabil,-23.18,SPX+R1K
-2026-12-08,DKNG,Draftkings Class A,-23.1,R1K
-2026-12-08,NRG,NRG Energy,-23.05,SPX+R1K
-2026-12-08,KLAC,KLA Corp,-22.92,SPX+NDX+R1K
-2026-12-08,DOX,Amdocs,-22.87,R1K
-2026-12-08,SEB,Seaboard,-22.68,R1K
-2026-12-08,DKS,Dicks Sporting,-22.64,R1K
-2026-12-08,LULU,Lululemon,-22.4,SPX+R1K
-2026-12-08,COHR,Coherent,-22.34,R1K
-2026-12-08,MTSI,Macom Technology Solutions,-22.12,R1K
-2026-12-08,GEV,GE Vernova,-22.04,SPX+R1K
-2026-12-08,AXSM,Axsome Therapeutics,-22.03,R1K
-2026-12-08,SOFI,Sofi Technologies,-22.01,R1K
-2026-12-08,SMTC,Semtech,-21.87,R1K
-2026-12-08,BG,Bunge Global SA,-21.64,R1K
-2026-12-08,RIVN,Rivian Automotive INC Class A,-21.44,R1K
-2026-12-08,BA,Boeing,-21.04,SPX+DJI+R1K
-2026-12-08,DECK,Deckers Outdoor,-20.96,SPX+R1K
-2026-12-08,FIG,Figma Class A,-20.46,R1K
 2026-12-09,AAOI,Applied Optoelectronics,-67.65,R1K
 2026-12-09,IREN,Iren,-64.31,R1K
 2026-12-09,FMC,FMC Corp,-63.12,SPX
@@ -256,3 +124,148 @@ data_date,ticker,name,deviation,index
 2026-12-09,SOFI,Sofi Technologies,-20.39,R1K
 2026-12-09,QXO,Qxo INC,-20.19,R1K
 2026-12-09,MRVL,Marvell Technology,-20.09,NDX+R1K
+2026-12-10,AAOI,Applied Optoelectronics,-69.86,R1K
+2026-12-10,IREN,Iren,-65.56,R1K
+2026-12-10,FMC,FMC Corp,-64.41,SPX
+2026-12-10,ASTS,Ast Spacemobile Class A,-63.15,R1K
+2026-12-10,FRMI,Fermi INC,-61.35,R1K
+2026-12-10,OKLO,Oklo Class A,-60.24,R1K
+2026-12-10,APLD,Applied Digital CORP,-59.2,R1K
+2026-12-10,XE,X-energy INC Class A,-57.28,R1K
+2026-12-10,GLXY,Galaxy Digital INC Class A,-55.62,R1K
+2026-12-10,MPT,Medical Properties Trust REIT INC,-55.47,R1K
+2026-12-10,QS,Quantumscape Class A,-53.44,R1K
+2026-12-10,UWMC,Uwm Holdings Class A,-52.79,R1K
+2026-12-10,ALM,Almonty Industries,-51.96,R1K
+2026-12-10,TTMI,Ttm Technologies INC,-51.81,R1K
+2026-12-10,DY,Dycom Industries INC,-51.76,R1K
+2026-12-10,CRDO,Credo Technology Group Holding LTD,-51.75,R1K
+2026-12-10,IONS,Ionis Pharmaceuticals,-51.43,R1K
+2026-12-10,PL,Planet Labs Class A,-50.55,R1K
+2026-12-10,MSTR,Strategy INC Class A,-49.81,R1K
+2026-12-10,WHR,Whirlpool,-49.44,SPX+R1K
+2026-12-10,STRL,Sterling Infrastructure,-48.88,R1K
+2026-12-10,ENPH,Enphase Energy,-48.55,SPX+R1K
+2026-12-10,CRWV,Coreweave Class A,-48.27,R1K
+2026-12-10,SNDK,Sandisk,-47.12,R1K
+2026-12-10,CRCL,Circle Internet Group Class A,-45.93,R1K
+2026-12-10,VICR,Vicor,-45.4,R1K
+2026-12-10,AMKR,Amkor Technology,-45.39,R1K
+2026-12-10,ALB,Albemarle,-43.05,SPX+R1K
+2026-12-10,MTZ,Mastec INC,-43.04,R1K
+2026-12-10,BHF,Brighthouse Financial,-42.99,R1K
+2026-12-10,FPS,Forgent Power Solutions Class A,-42.5,R1K
+2026-12-10,CIEN,Ciena,-42.13,R1K
+2026-12-10,WULF,Terawulf,-42.12,R1K
+2026-12-10,BMNR,Bitmine Immersion Technologies,-41.17,R1K
+2026-12-10,FIS,Fidelity National Info,-41.16,SPX+R1K
+2026-12-10,COIN,Coinbase Global INC Class A,-40.3,R1K
+2026-12-10,AUR,Aurora Innovation Class A,-39.99,R1K
+2026-12-10,INTC,Intel,-39.65,SPX+NDX+R1K
+2026-12-10,KTOS,Kratos Defense And Security Soluti,-39.44,R1K
+2026-12-10,FICO,Fair Isaac,-38.88,SPX+R1K
+2026-12-10,TER,Teradyne,-38.41,SPX+R1K
+2026-12-10,IESC,Ies INC,-38.16,R1K
+2026-12-10,NVDA,Nvidia,-37.21,SPX+NDX+R1K
+2026-12-10,RDDT,Reddit Class A,-37.11,R1K
+2026-12-10,LRCX,Lam Research,-36.46,SPX+NDX+R1K
+2026-12-10,VRT,Vertiv Holdings Class A,-36.43,R1K
+2026-12-10,FLEX,Flex LTD,-36.24,R1K
+2026-12-10,KRMN,Karman Holdings INC,-36.05,R1K
+2026-12-10,FORM,Formfactor INC,-35.91,R1K
+2026-12-10,ECG,Everus Construction Group,-35.61,R1K
+2026-12-10,ORCL,Oracle,-35.13,SPX+R1K
+2026-12-10,FN,Fabrinet,-34.94,R1K
+2026-12-10,ONTO,Onto Innovation,-34.81,R1K
+2026-12-10,BROS,Dutch Bros Class A,-34.63,R1K
+2026-12-10,GLW,Corning,-34.42,SPX+R1K
+2026-12-10,BFAM,Bright Horizons Family Solutions I,-34.3,R1K
+2026-12-10,AA,Alcoa CORP,-34.0,R1K
+2026-12-10,DOCN,Digitalocean Holdings,-33.65,R1K
+2026-12-10,CTVA,Corteva,-33.55,SPX+R1K
+2026-12-10,NXT,Nextpower INC Class A,-33.45,R1K
+2026-12-10,BIRK,Birkenstock Holding PLC,-33.44,R1K
+2026-12-10,ALNY,Alnylam Pharmaceuticals,-33.39,R1K
+2026-12-10,BLSH,Bullish,-33.24,R1K
+2026-12-10,AMAT,Applied Materials,-33.15,SPX+NDX+R1K
+2026-12-10,GFS,Globalfoundries,-33.0,R1K
+2026-12-10,CAT,Caterpillar,-32.8,SPX+DJI+R1K
+2026-12-10,ARWR,Arrowhead Pharmaceuticals,-32.31,R1K
+2026-12-10,SLM,Slm CORP,-32.24,R1K
+2026-12-10,FIX,Comfort Systems USA,-32.09,R1K
+2026-12-10,LITE,Lumentum Holdings,-31.94,R1K
+2026-12-10,SFM,Sprouts Farmers Market INC,-31.68,R1K
+2026-12-10,ALAB,Astera Labs,-31.68,R1K
+2026-12-10,FSLR,First Solar,-31.64,SPX+R1K
+2026-12-10,JBLU,JetBlue Airways,-31.14,DJI
+2026-12-10,AEIS,Advanced Energy Industries,-30.91,R1K
+2026-12-10,WLK,Westlake CORP,-30.76,R1K
+2026-12-10,TPL,Texas Pacific Land,-30.36,R1K
+2026-12-10,POWL,Powell Industries INC,-30.33,R1K
+2026-12-10,CRS,Carpenter Technology,-30.33,R1K
+2026-12-10,IPGP,Ipg Photonics CORP,-30.05,R1K
+2026-12-10,WDC,Western Digital,-29.94,SPX+R1K
+2026-12-10,MP,MP Materials CORP Class A,-29.86,R1K
+2026-12-10,SMCI,Super Micro Computer INC,-29.78,R1K
+2026-12-10,FLUT,Flutter Entertainment PLC,-29.77,R1K
+2026-12-10,MKSI,Mks,-29.68,R1K
+2026-12-10,OLN,Olin CORP,-29.65,R1K
+2026-12-10,FIG,Figma Class A,-29.39,R1K
+2026-12-10,LOPE,Grand Canyon Education INC,-29.18,R1K
+2026-12-10,SPXC,Spx Technologies INC,-29.05,R1K
+2026-12-10,STX,Seagate,-28.92,SPX
+2026-12-10,NOW,ServiceNow,-28.74,SPX+R1K
+2026-12-10,DKS,Dicks Sporting,-28.58,R1K
+2026-12-10,BURL,Burlington Stores,-28.44,R1K
+2026-12-10,DKNG,Draftkings Class A,-28.18,R1K
+2026-12-10,CDE,Coeur Mining,-28.12,R1K
+2026-12-10,STWD,Starwood Property Trust REIT INC,-27.85,R1K
+2026-12-10,HL,Hecla Mining,-27.35,R1K
+2026-12-10,GEV,GE Vernova,-26.95,SPX+R1K
+2026-12-10,ALGM,Allegro Microsystems INC,-26.95,R1K
+2026-12-10,CMI,Cummins,-26.93,SPX+R1K
+2026-12-10,BWXT,Bwx Technologies INC,-26.92,R1K
+2026-12-10,RIVN,Rivian Automotive INC Class A,-26.74,R1K
+2026-12-10,BLDR,Builders FirstSource,-26.3,SPX+R1K
+2026-12-10,CW,Curtiss Wright,-26.23,R1K
+2026-12-10,SITM,Sitime,-26.17,R1K
+2026-12-10,RKLB,Rocket Lab CORP,-26.04,R1K
+2026-12-10,IONQ,Ionq,-26.03,R1K
+2026-12-10,SEB,Seaboard,-25.75,R1K
+2026-12-10,QXO,Qxo INC,-25.51,R1K
+2026-12-10,ON,ON Semiconductor,-25.41,SPX+NDX+R1K
+2026-12-10,MCHP,Microchip Technology,-25.37,SPX+NDX+R1K
+2026-12-10,RMBS,Rambus,-25.03,R1K
+2026-12-10,KLAC,KLA Corp,-24.78,SPX+NDX+R1K
+2026-12-10,MRVL,Marvell Technology,-24.74,NDX+R1K
+2026-12-10,JBL,Jabil,-24.67,SPX+R1K
+2026-12-10,PATH,Uipath INC Class A,-24.34,R1K
+2026-12-10,NVT,Nvent Electric PLC,-24.34,R1K
+2026-12-10,SOFI,Sofi Technologies,-24.31,R1K
+2026-12-10,LKQ,Lkq CORP,-24.24,SPX+R1K
+2026-12-10,CRUS,Cirrus Logic,-24.19,R1K
+2026-12-10,DOX,Amdocs,-23.84,R1K
+2026-12-10,NFLX,Netflix,-23.77,SPX+NDX+R1K
+2026-12-10,AXSM,Axsome Therapeutics,-23.75,R1K
+2026-12-10,FIGR,Figure Technology Solutions Class,-23.62,R1K
+2026-12-10,BA,Boeing,-23.61,SPX+DJI+R1K
+2026-12-10,HOOD,Robinhood Markets Class A,-23.53,R1K
+2026-12-10,LULU,Lululemon,-23.45,SPX+R1K
+2026-12-10,VIAV,Viavi Solutions,-23.39,R1K
+2026-12-10,MTSI,Macom Technology Solutions,-23.01,R1K
+2026-12-10,SMTC,Semtech,-22.4,R1K
+2026-12-10,HUBS,Hubspot,-22.16,R1K
+2026-12-10,DECK,Deckers Outdoor,-21.78,SPX+R1K
+2026-12-10,NRG,NRG Energy,-21.62,SPX+R1K
+2026-12-10,ASML,ASML Holding,-21.57,NDX
+2026-12-10,CAI,Caris Life Sciences,-21.47,R1K
+2026-12-10,MDB,Mongodb Class A,-21.04,R1K
+2026-12-10,Q,Qnity Electronics,-20.9,R1K
+2026-12-10,CGNX,Cognex,-20.47,R1K
+2026-12-10,WSC,Willscot Holdings Class A,-20.39,R1K
+2026-12-10,BE,Bloom Energy Class A,-20.35,R1K
+2026-12-10,LII,Lennox International INC,-20.29,R1K
+2026-12-10,LINE,Lineage,-20.12,R1K
+2026-12-10,LYB,LyondellBasell,-20.12,SPX+R1K
+2026-12-10,ARE,Alexandria RE,-20.03,SPX+R1K
+2026-12-10,BKR,Baker Hughes,-20.02,SPX+R1K
