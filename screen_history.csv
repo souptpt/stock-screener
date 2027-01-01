@@ -138,7 +138,7 @@ data_date,ticker,name,deviation,index
 2026-12-31,GLXY,Galaxy Digital INC Class A,-57.44,R1K
 2026-12-31,OKLO,Oklo Class A,-55.58,R1K
 2026-12-31,QS,Quantumscape Class A,-54.8,R1K
-2026-12-31,UWMC,Uwm Holdings Class A,-53.2,R1K
+2026-12-31,UWMC,Uwm Holdings Class A,-53.22,R1K
 2026-12-31,PL,Planet Labs Class A,-52.12,R1K
 2026-12-31,IONS,Ionis Pharmaceuticals,-52.01,R1K
 2026-12-31,CRDO,Credo Technology Group Holding LTD,-50.9,R1K
@@ -212,7 +212,6 @@ data_date,ticker,name,deviation,index
 2026-12-31,FSLR,First Solar,-27.34,SPX+R1K
 2026-12-31,POWL,Powell Industries INC,-27.24,R1K
 2026-12-31,OLN,Olin CORP,-27.2,R1K
-2026-12-31,STWD,Starwood Property Trust REIT INC,-27.1,R1K
 2026-12-31,CAT,Caterpillar,-27.1,SPX+DJI+R1K
 2026-12-31,YETI,Yeti Holdings,-26.98,R1K
 2026-12-31,FIX,Comfort Systems USA,-26.65,R1K
@@ -227,13 +226,14 @@ data_date,ticker,name,deviation,index
 2026-12-31,LITE,Lumentum Holdings,-25.25,R1K
 2026-12-31,ECG,Everus Construction Group,-25.1,R1K
 2026-12-31,TPL,Texas Pacific Land,-24.99,R1K
+2026-12-31,STWD,Starwood Property Trust REIT INC,-24.86,R1K
 2026-12-31,NXT,Nextpower INC Class A,-24.71,R1K
 2026-12-31,FIVE,Five Below,-24.49,R1K
 2026-12-31,ORCL,Oracle,-24.21,SPX+R1K
 2026-12-31,NVR,Nvr,-23.99,SPX+R1K
 2026-12-31,LYB,LyondellBasell,-23.46,SPX+R1K
-2026-12-31,LII,Lennox International INC,-23.2,R1K
 2026-12-31,ZG,Zillow Group Class A,-22.91,R1K
+2026-12-31,LII,Lennox International INC,-22.9,R1K
 2026-12-31,FLUT,Flutter Entertainment PLC,-22.61,R1K
 2026-12-31,CAVA,Cava Group,-22.54,R1K
 2026-12-31,DKNG,Draftkings Class A,-22.5,R1K
@@ -249,13 +249,12 @@ data_date,ticker,name,deviation,index
 2026-12-31,BA,Boeing,-21.49,SPX+DJI+R1K
 2026-12-31,CRM,Salesforce,-21.39,SPX+NDX+DJI+R1K
 2026-12-31,LKQ,Lkq CORP,-21.3,SPX+R1K
-2026-12-31,ON,ON Semiconductor,-21.2,SPX+NDX+R1K
 2026-12-31,SPXC,Spx Technologies INC,-21.2,R1K
-2026-12-31,WSM,Williams Sonoma INC,-21.18,R1K
+2026-12-31,ON,ON Semiconductor,-21.2,SPX+NDX+R1K
 2026-12-31,CW,Curtiss Wright,-21.18,R1K
+2026-12-31,WSM,Williams Sonoma INC,-21.18,R1K
 2026-12-31,ALGM,Allegro Microsystems INC,-21.08,R1K
 2026-12-31,ACI,Albertsons Company Class A,-21.0,R1K
-2026-12-31,LINE,Lineage,-20.91,R1K
 2026-12-31,SITM,Sitime,-20.7,R1K
 2026-12-31,CARR,Carrier Global,-20.58,SPX+R1K
 2026-12-31,LPLA,Lpl Financial Holdings,-20.43,R1K
